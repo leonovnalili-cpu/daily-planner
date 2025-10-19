@@ -1,0 +1,42 @@
+body {
+  font-family: sans-serif;
+  background: #f0f0f0;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+}
+#controls {
+  text-align: center;
+  margin-bottom: 20px;
+}
+#controls button {
+  margin: 0 10px;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.day {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.day-header {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.note {
+  display: block;
+  width: 100%;
+  margin-bottom: 5px;
+}
+.add-btn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
